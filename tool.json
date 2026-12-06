@@ -1,0 +1,1 @@
+{"model":"x","max_tokens":300,"stream":true,"tools":[{"name":"get_weather","description":"Get the weather for a city","input_schema":{"type":"object","properties":{"city":{"type":"string"}},"required":["city"]}}],"messages":[{"role":"user","content":"What is the weather in Kuala Lumpur? Use the tool."}]}
